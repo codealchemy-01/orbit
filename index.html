@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbit: Subscription Tracker</title>
+<meta name="description" content="An Android app that keeps track of your subscriptions, reminds you before renewals and helps you cancel the ones you don't use. No account, no ads.">
+<meta name="theme-color" content="#0A0A10">
+<link rel="icon" href="icon.png">
+<style>
+:root{--bg:#0A0A10;--card:#14141E;--line:#272736;--text:#F2F2F7;--muted:#A5A5B8;--accent:#A99DFF;--green:#3DDC97;--amber:#FFB547}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--text);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)} a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:center;gap:12px;padding:24px 0;flex-wrap:wrap}
+header img{width:38px;height:38px} header b{font-size:18px;margin-right:auto}
+nav{display:flex;gap:22px} nav a{color:var(--muted);text-decoration:none;font-size:15px} nav a:hover{color:var(--text)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding:56px 0 88px}
+h1{font-size:clamp(36px,5.4vw,58px);line-height:1.08;letter-spacing:-.03em;text-wrap:balance}
+.hero p{color:var(--muted);font-size:19px;margin:20px 0 28px;max-width:33em}
+.soon{display:inline-block;padding:12px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);font-weight:600;font-size:15px}
+.next{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:22px}
+.next h2{font-size:15px;margin-bottom:6px}
+.next li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid var(--line)} .next li:first-child{border:0}
+.next ul,.facts{list-style:none;padding:0} .next small{display:block;color:var(--muted);font-size:13.5px} .next .r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.next .due{color:var(--amber)} .next .ex{color:var(--muted);font-size:13px;margin:8px 0 0}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2.t{font-size:30px;letter-spacing:-.02em;line-height:1.2;margin-bottom:28px;text-wrap:balance}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:28px 48px}
+.facts b{display:block;font-size:18px;margin-bottom:4px} .facts span,.plan p{color:var(--muted)}
+.plan{max-width:680px} .plan p+p{margin-top:14px} .plan strong{color:var(--text)}
+#privacy .doc{max-width:680px} .doc h3{font-size:18px;margin:28px 0 6px} .doc p{color:#CFCFDC;margin-bottom:10px} .doc p b{color:var(--text)} .doc .muted{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);font-size:15px;display:flex;gap:8px 24px;flex-wrap:wrap}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:36px;padding:28px 0 56px}.facts{grid-template-columns:1fr}section{padding:48px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><img src="icon.png" alt=""><b>Orbit</b><nav><a href="#features">Features</a><a href="#premium">Premium</a><a href="#privacy">Privacy policy</a></nav></header>
+<main>
+<div class="hero">
+  <div>
+    <h1>Know what you're paying for</h1>
+    <p>Orbit is an Android app that keeps all your subscriptions in one place, reminds you before each renewal, and helps you cancel the ones you don't use.</p>
+    <span class="soon">Coming soon to Google Play</span>
+  </div>
+  <div class="next">
+    <h2>Coming up</h2>
+    <ul>
+      <li><div>Design tool<small>Free trial</small></div><div class="r">$16.00<small class="due">Trial ends in 2 days</small></div></li>
+      <li><div>Music<small>Monthly</small></div><div class="r">$11.99<small>In 5 days</small></div></li>
+      <li><div>Gym<small>Monthly</small></div><div class="r">$39.99<small>In 9 days</small></div></li>
+    </ul>
+    <p class="ex">Example amounts</p>
+  </div>
+</div>
+<section id="features">
+  <h2 class="t">What it does</h2>
+  <ul class="facts">
+    <li><b>Reminds you in time</b><span>Get a notification before a renewal or the end of a free trial, and put it off until tomorrow if you're busy.</span></li>
+    <li><b>Shows where the money goes</b><span>See monthly and yearly totals by category, with 49 currencies converted into yours.</span></li>
+    <li><b>Helps you cancel</b><span>Follow the steps for about 50 popular services, with a button to the right page.</span></li>
+    <li><b>Fills in the form for you</b><span>Share a payment message from your bank and Orbit picks out the service, amount and date. It can't read your messages by itself.</span></li>
+    <li><b>Keeps your next payment in view</b><span>Add the home screen widget, or open the calendar to see the month ahead.</span></li>
+    <li><b>Stays private</b><span>There's no account to create and no ads. Lock the app with a PIN or fingerprint, and hide amounts with one tap.</span></li>
+  </ul>
+</section>
+<section id="premium">
+  <h2 class="t">Free, with an optional upgrade</h2>
+  <div class="plan">
+    <p><strong>Free</strong> covers up to 5 active subscriptions, with reminders, cancel guides, app lock and backup to a file.</p>
+    <p><strong>Orbit Premium</strong> removes the limit and adds more insights, automatic backup, spreadsheet export, an upcoming payments widget and extra themes. Pay yearly, or once for lifetime access.</p>
+    <p>Premium is sold only through Google Play, which shows the price in your currency before you buy. You can cancel a yearly plan or ask for a refund through Google Play.</p>
+  </div>
+</section>
+<section id="privacy">
+  <h2 class="t">Privacy policy</h2>
+  <div class="doc">
+<!-- Keep word for word the same as PRIVACY_HTML in app/src/main/assets/index.html -->
+<p class="muted">Last updated 23 December 2026</p>
+<p><b>The short version:</b> Orbit has no account, no ads and no tracking. Your subscriptions stay on your phone, apart from backups, which go to places you control.</p>
+<h3>Who we are</h3><p>Orbit: Subscription Tracker is an Android app made by Code Alchemy Labs. In this policy, "we" means Code Alchemy Labs.</p>
+<h3>What Orbit stores</h3><p>The subscriptions you add, their prices and dates, your notes and settings. All of it is kept on your phone, inside the app. We don't have a server and never receive it.</p>
+<h3>Backups</h3><p>If you turn on backups, Orbit saves a copy to the place you choose: a folder on your phone, or your own Google Drive. Google Drive copies are handled by Google under its own privacy policy. We can't see them.</p>
+<p>Separately, if Android's own backup is on for your phone, Google may keep a copy of Orbit's data in your Google account, so it can come back on a new phone. You can turn that off in your phone's settings. We can't see that copy either.</p>
+<h3>Logos</h3><p>To show a service's logo, Orbit asks for its icon using the website address you entered (for example netflix.com). It asks Google's and DuckDuckGo's icon services, or that website directly. Like any web request, they see that website address and your phone's internet address. No other details about you or your subscriptions are sent. You can turn logos off in Settings, or type a different website.</p>
+<h3>Bank messages</h3><p>When you share or paste a bank SMS into Orbit, it's read on your phone to fill in the form. The message itself isn't saved or sent anywhere. Orbit can't read your SMS on its own.</p>
+<h3>Notifications and widgets</h3><p>Renewal reminders and home-screen widgets are created on your phone. Turn on "Hide amounts" to keep prices off them.</p>
+<h3>App lock and fingerprint</h3><p>Your PIN is stored on your phone in a scrambled (hashed) form. Fingerprint unlock is handled by Android: Orbit only learns whether it succeeded, never your fingerprint.</p>
+<h3>Premium purchases</h3><p>Purchases are made through Google Play. Google processes the payment under its own privacy policy. The app only learns whether Premium is active. Google shows us basic order details, such as the order number, country and amount, but never your card or bank details.</p>
+<h3>Feedback emails</h3><p>If you send feedback, your email app sends it, along with the app version, Android version, phone model, screen size, language, time zone, plan, number of subscriptions and currency. You can see and remove these details before you send. We use the email only to reply and fix problems.</p>
+<h3>Sharing and selling</h3><p>We don't sell or share your data, and Orbit has no analytics or advertising tools.</p>
+<h3>Deleting your data</h3><p>Settings → Erase all data deletes everything in Orbit. Uninstalling also removes it. Backups you made stay where you saved them until you delete them.</p>
+<h3>Changes and contact</h3><p>If this policy changes, the date above will change too. Questions? Write to <a href="mailto:codealchemy01@gmail.com">codealchemy01@gmail.com</a>.</p>
+  </div>
+</section>
+</main>
+<footer><span>Made by Code Alchemy Labs</span><a href="mailto:codealchemy01@gmail.com">codealchemy01@gmail.com</a></footer>
+</div>
+</body>
+</html>
